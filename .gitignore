@@ -1,0 +1,3 @@
+scripts/.ipynb_checkpoints/fracfocus_data_cleanup-checkpoint.ipynb
+*.gpkg-shm
+*.gpkg-wal
